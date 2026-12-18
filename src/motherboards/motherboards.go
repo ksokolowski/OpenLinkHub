@@ -200,7 +200,7 @@ func GetMotherboardHeaderLabel(header int) string {
 	}
 
 	val, ok := m.Headers[header]
-	if !ok {
+	if !ok || val.HeaderLabel == "" {
 		return ""
 	}
 
